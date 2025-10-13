@@ -1,0 +1,7 @@
+# Ignorar cache e arquivos temporários
+__pycache__/
+*.pyc
+
+# Ignorar ambiente virtual
+venv/
+.env/
